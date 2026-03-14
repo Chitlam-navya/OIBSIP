@@ -1,0 +1,65 @@
+Oasis Infobyte Internship - Java Development
+Intern Details:
+
+Name: Chitlam Navya
+
+Internship Domain: Java Development
+
+Organization: Oasis Infobyte
+
+Task Title:
+
+ATM Interface
+
+Task Description:
+
+This task is a console-based Java application that simulates the working of an ATM machine. The program allows users to perform basic banking operations such as checking account balance, depositing money, and withdrawing money.
+
+The system provides a menu-driven interface where users can select different options to perform transactions. It demonstrates how ATM systems handle simple banking operations using Java programming concepts.
+
+Features:
+
+Check account balance
+
+Deposit money
+
+Withdraw money
+
+Menu-driven console interface
+
+Simple and user-friendly program flow
+
+Technologies Used:
+
+Java
+
+JDK (Java Development Kit)
+
+Console Interface
+
+Concepts Used
+
+Classes and Objects
+
+Methods
+
+Conditional Statements (if–else / switch)
+
+Loops
+
+Scanner Class
+
+How to Run the Program:
+1. Compile the Program
+javac ATMInterface.java
+2. Run the Program
+java ATMInterface
+Project Structure
+ATMInterface
+│
+├── ATMInterface.java
+├── ATMInterface.class
+├── Screenshots
+└── README.md
+Author:
+Chitlam Navya

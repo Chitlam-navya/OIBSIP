@@ -1,0 +1,68 @@
+Oasis Infobyte Internship - Java Development
+Intern Details
+
+Name: Chitlam Navya
+
+Internship Domain: Java Development
+
+Organization: Oasis Infobyte
+
+Task Title:
+
+Online Reservation Management System
+
+Task Description:
+
+This task is a console-based Java application that simulates an online reservation management system.
+The system allows users to log in, book tickets, view reservation details, and cancel reservations through a menu-driven interface.
+
+The program demonstrates how reservation systems work in real-world applications using simple Java programming concepts.
+
+Features:
+
+User login authentication
+
+Ticket reservation system
+
+View reservation details
+
+Cancel reservation
+
+Menu-driven console interface
+
+Easy and interactive user experience
+
+Technologies Used:
+
+Java
+
+JDK (Java Development Kit)
+
+Console Interface
+
+Concepts Used
+
+Classes and Objects
+
+Conditional Statements (if–else / switch)
+
+Loops (while / do-while)
+
+Scanner Class for user input
+
+Basic data handling
+
+How to Run the Program:
+1. Compile the Program
+javac MainSystem.java
+2. Run the Program
+java MainSystem
+Project Structure
+OnlineReservationSystem
+│
+├── MainSystem.java
+├── MainSystem.class
+├── Screenshots
+└── README.md
+Author:
+Chitlam Navya

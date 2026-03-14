@@ -1,0 +1,65 @@
+Oasis Infobyte Internship - Java Development
+Intern Details:
+
+Name: Chitlam Navya
+
+Internship Domain: Java Development
+
+Organization: Oasis Infobyte
+
+Task Title:
+
+Number Guessing Game
+
+Task Description:
+
+This task is a console-based Java application where the system generates a random number between 1 and 100, and the user tries to guess the number.
+
+After each attempt, the program gives hints such as "Too High" or "Too Low" to guide the user. The game continues until the user correctly guesses the number. The program also displays the total number of attempts taken to guess the correct number.
+
+Features:
+
+Random number generation
+
+User input through console
+
+Hint-based feedback (Too High / Too Low)
+
+Attempt counter
+
+Simple and interactive gameplay
+
+Technologies Used:
+
+Java
+
+JDK (Java Development Kit)
+
+Console Interface
+
+Concepts Used
+
+Variables and Data Types
+
+Loops (while / do-while)
+
+Conditional Statements (if–else)
+
+Scanner Class
+
+Random Class
+
+How to Run the Program:
+1. Compile the Program
+javac NumberGuessingGame.java
+2. Run the Program
+java NumberGuessingGame
+Project Structure
+NumberGuessingGame
+│
+├── NumberGuessingGame.java
+├── NumberGuessingGame.class
+├── Screenshots
+└── README.md
+Author:
+Chitlam Navya
